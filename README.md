@@ -102,13 +102,13 @@ Open the local URL shown by Flask in your browser.
 
 The application dashboard provides an interactive interface for handwritten digit recognition.
 
-![Dashboard](dashboard.png)
+<img src="./dashboard.png.jpeg" alt="Dashboard" width="800"/>
 
 ### Digit Recognition Result
 
 The application processes the handwritten input and predicts the recognized digit using the trained CNN model.
 
-![Digit Recognition](digit-recognition.png)
+<img src="./digit-recognition.png.jpeg" alt="Digit Recognition Result" width="800"/>
 
 ## 🎯 Learning Outcomes
 
